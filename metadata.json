@@ -1,0 +1,6 @@
+{
+  "name": "SEYRON: THE LAST SAVIOUR",
+  "description": "A playable 2D side-scrolling cinematic military survival-action game featuring stealth, tactical combat, vehicle chase, boss fights, and a 6-mission story campaign.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
